@@ -1,73 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<body>
-    
-<!-- Header section -->
- <div>
-   <div class="top">
-<header>
-    <strong>Zenvia</strong>
-    <small>Hospital</small>
-</header>
- 
-<!-- nav section -->
- <nav>
-    <a href="./index.html">Home</a>
-    <a href="./aboutus.html">About</a>
-    <a href="./services.html">Services</a>
-    <a href="./doctors.html">Doctors</a>
-    <a href="./contactus.html">Contact</a>
- </nav>
-   </div>
-   
-<!-- hero section -->
- <div class="touch">
-<h1>Get in Touch</h1>
-<p>We're here to help. Reach out to us for any questions,feedback or support.</p>
- </div>
- <div class="contactcontainer">
-<div class="grid">
-<div>
-   <h5>Our Location</h5>
-   <p>123 Health Street,Abuja,Nigeria.</p>
-</div>
-<div>
-   <h5>Phone</h5>
-   <p>+234 810 123 4567 <br>+234 805 967 6543</p>
-</div>
-<div>
-   <h5>Email</h5>
-   <p>flourish31@gmail.com</p>
-</div>
-<div>
-   <h5>Opening Hours</h5>
-<p>24/7</p>
-</div>
-</div>
-<div class="ungrid">
-<h4>Send us a message</h4>
-<form action="">
-<label for="">Name</label><br>
-<input type="text" name="" id="" placeholder="Your name"><br>
+  <body>
+    <!-- Header section -->
+    <div class="topcontainer">
+      <header>
+        <div class="logo">
+          <span>💚</span>
 
-<label for="">Email</label><br>
-<input type="text" name="" id="" placeholder="your@gmail.com"><br>
+          <div class="top">
+            <h2>Zenvia</h2>
+            <small>Hospital</small>
+          </div>
+        </div>
 
-Message <br>
-<textarea name="" id="" cols="30" rows="5" placeholder="Type your message here"></textarea>
-</form>
+        <!-- nav section -->
+        <nav>
+          <a href="./index.html">Home</a>
+          <a href="./aboutus.html">About</a>
+          <a href="./services.html">Services</a>
+          <a href="./doctors.html">Doctors</a>
+          <a href="./contactus.html">Contact</a>
+          <a href="./appointment.html" class="button">Book an Appointment</a>
+        </nav>
+      </header>
 
+      <!-- hero section -->
+      <section class="contact-top">
+        <div class="touch">
+          <h1>Get in Touch</h1>
+          <p>
+            We're here to help. Reach out to us for any questions,
+            <br />feedback or support.
+          </p>
+        </div>
+      </section>
 
-</div>
- </div>
+      <section class="contact-container">
+        <div class="contact-info">
+          <div class="info">
+            <div class="ic"></div>
+            <h3>Our Location</h3>
+            <p>123 Health Street,Abuja,Nigeria.</p>
+          </div>
+          <div class="contact-info">
+            <div class="ic"></div>
+            <h3>Phone</h3>
+            <p>+234 810 123 4567 <br />+234 805 967 6543</p>
+          </div>
+          <div class="contact-info">
+            <div class="ic"></div>
+            <h3>Email</h3>
+            <p>flourish31@gmail.com</p>
+          </div>
+          <div class="contact-info">
+            <div class="ic"></div>
+            <h3>Opening Hours</h3>
+            <p>24/7</p>
+          </div>
+        </div>
 
- </div>
-</body>
+        <div class="contact-form">
+          <h2>Send us a message</h2>
+          <form action="https://formspree.io/f/mwlbeyez" method="POST" class="form-row">
+            
+              <div class="input-box">
+                <label for="">Name</label>
+                <input
+                  type="text"
+                  name=""
+                  id=""
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="input-box">
+                <label for="">Email</label>
+                <input
+                  type="text"
+                  name=""
+                  id=""
+                  placeholder="your@gmail.com"
+                  required
+                />
+              </div>
+              <div class="input-box">
+                <label for="">Message</label>
+                <textarea
+                  name=""
+                  id=""
+                  cols="30"
+                  rows="5"
+                  placeholder="Type your message here"
+                ></textarea>
+                <button type="submit">Send Message</button>
+              </div>
+            
+          </form>
+        </div>
+      </section>
+    </div>
+  </body>
 </html>
