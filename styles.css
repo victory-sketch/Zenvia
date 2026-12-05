@@ -303,6 +303,7 @@ line-height: 1.5;
     font-size: 13px;
     line-height: 1.5;
 }
+
 /* Banner */
 .banner{
     height: 245px;
@@ -418,6 +419,7 @@ margin-left: 10px;
     display: block;
     text-align: center;
 }
+
 /* Hero Section */
 .doctors-top{
     height: 260px;
@@ -589,51 +591,68 @@ margin-bottom: 15px;
     line-height: 1.8;
 }
 /* Contact Form */
-.contact-form h2{
-    color: #0874c5;
-    font-size: 27px;
-    margin-bottom: 30px;
-
-}
-.form.row{
-    display: flex;
-    gap: 30px;
-}
-.input-box{
+.contact-form {
     width: 100%;
-    margin-bottom: 30px;
+    max-width: 400px;
 }
-.input-box label{
-    display: block;
-    color: #173d70;
-    font-weight: bold;
+
+.contact-form h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.contact-form form {
+    display: block !important;
+    width: 100%;
+}
+
+.contact-form .form-group {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    width: 100%;
     margin-bottom: 12px;
 }
-.input-box label span{
-    color: red;
+
+.contact-form label {
+    display: block !important;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #173d70;
 }
-.input-box input,.input-box textarea{
-    width: 100%;
-    padding: 18px;
-    border: 2px solid #dceaf5;
-    border-radius: 10px;
-    font-size: 16px;
+
+.contact-form input {
+    display: block !important;
+    width: 100% !important;
+    max-width: 220px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #dceaf5;
+    border-radius: 8px;
+    font-size: 14px;
 }
-.input-box textarea{
+
+.contact-form textarea {
+    display: block !important;
+    width: 100% !important;
+    max-width: 220px;
     height: 140px;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #dceaf5;
+    border-radius: 8px;
+    font-size: 14px;
     resize: vertical;
 }
-.contact-form button{
-    width: 100%;
-    padding: 20px;
-    background: #087dcc;
+
+.contact-form button {
+    display: block;
+    background: #4285c5;
     color: white;
-    border-radius: 11px;
-    font-size: 18px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 5px;
     cursor: pointer;
-}
-.contact-form button:hover{
-    background: #065da0;
 }
 /* Appointment */
 .appoint{
@@ -665,4 +684,394 @@ text-align: center;
     padding: 10px;
     display: block;
 
+}
+/* Responsiveness */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =====================================
+   SMALL PHONES: 320px - 375px
+===================================== */
+
+@media screen and (max-width: 375px) {
+
+    body {
+        padding: 5px;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .logo h2 {
+        font-size: 17px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero-image {
+        height: 190px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+
+    .card {
+        height: auto;
+        min-height: 210px;
+    }
+
+    .doctors {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+
+    .doctor-text h1 {
+        font-size: 25px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .info-box p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .touch h1 {
+        font-size: 27px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================
+   NORMAL PHONES: 376px - 480px
+===================================== */
+
+@media screen and (min-width: 376px) and (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero-image {
+        height: 220px;
+    }
+
+    .services-container,
+    .doctors {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .info-box p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* =====================================
+   LARGE PHONES: 481px - 600px
+===================================== */
+
+@media screen and (min-width: 481px) and (max-width: 600px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 260px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .doctors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================
+   TABLETS: 601px - 900px
+===================================== */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    body {
+        padding: 12px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .hero-text {
+        width: 55%;
+    }
+
+    .hero-image {
+        width: 45%;
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .doctors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .about {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .contact-info {
+        border-right: none;
+        border-bottom: 2px solid #e0effa;
+        padding-bottom: 20px;
+    }
+
+    .reasons {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =====================================
+   SMALL LAPTOPS: 901px - 1200px
+===================================== */
+
+@media screen and (min-width: 901px) and (max-width: 1200px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 30px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 25px;
+    }
+
+    .doctors {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr 1.2fr;
+        padding: 30px;
+        gap: 25px;
+    }
+
+    .info-box p {
+        font-size: 19px;
+    }
+}
+
+
+/* =====================================
+   DESKTOP: 1201px - 1600px
+===================================== */
+
+@media screen and (min-width: 1201px) and (max-width: 1600px) {
+
+    .services-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .doctors {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+
+/* =====================================
+   LARGE SCREENS: 1601px AND ABOVE
+===================================== */
+
+@media screen and (min-width: 1601px) {
+
+    body {
+        max-width: 1800px;
+        margin: auto;
+    }
+
+    .hero {
+        padding: 60px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 50px;
+    }
+
+    .doctors {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px;
+    }
+
+    .contact-container {
+        padding: 60px 80px;
+    }
 }
