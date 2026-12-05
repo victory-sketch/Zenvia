@@ -9,18 +9,19 @@ body{
     background: #f4faff;
     color: #123d78;
     padding: 20px;
-
 }
 /* nav section */
 header{
     display: flex;
-    align-items: center;
+    align-items:center;
     justify-content: space-between;
     background: white;
     padding: 15px 25px;
     border:  1px solid #c9e3fa;
     border-radius: 8px;
-
+}
+.active{
+    border-bottom: #005da8;
 }
 .logo{
     display: flex;
@@ -40,6 +41,7 @@ header{
 nav{
     display: flex;
     gap: 18px;
+
 }
 nav a{
     text-decoration: none;
@@ -212,25 +214,29 @@ text-decoration: none;
 }
 .story{
     width: 100%;
-    text-align: left;
+    text-align: justify;
 }
 .story h2{
     color: #0875ce;
     margin-bottom: 12px;
     font-size: 24px;
+    text-align: center;
 }
 .story p{
     font-size: 14px;
     line-height: 1.7;
     color: #66819b;
     margin-bottom: 12px;
+    text-align: center;
 }
 /* Mission Vision Values */
 .features{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
     width: 100%;
+    margin-top: 30px;
 }
 .mission{
     text-align: center;
@@ -260,11 +266,15 @@ line-height: 1.5;
 .why {
     background: #edf7ff;
     padding: 30px;
+    border-top: 1px solid #0875ce;
+    margin-top: 40px;
+
 }
 
 .why h2 {
     color: #0875ce;
     margin-bottom: 25px;
+    
 }
 
 .reasons {
@@ -315,10 +325,13 @@ line-height: 1.5;
 }
 .banner h1{
     font-size: 40px;
-    margin-bottom: 20px;
 }
 .banner p{
     font-size: 20px;
+    margin-top: -20px;
+}
+.ben{
+    display: block;
 }
 /* Service Cards */
 .services-container{
@@ -328,6 +341,7 @@ line-height: 1.5;
     gap: 20px;
     padding: 35px;
     background: white;
+    margin-bottom: 30px;
 }
 .card{
     width: 100%;
@@ -393,6 +407,7 @@ align-items: center;
 gap: 25px;
 border-radius: 10px;
 padding-bottom: 50px;
+margin-bottom: 10px;
 }
 .contact-icon{
 width: 70px;
